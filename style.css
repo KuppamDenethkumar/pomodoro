@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #2b2d6e, #4c2fb3);
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+.app {
+  width: 280px;
+  padding: 30px 20px;
+  border-radius: 20px;
+  background: rgba(0,0,0,0.3);
+  backdrop-filter: blur(20px);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.task {
+  background: rgba(255,255,255,0.1);
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* TIMER */
+.timer-wrap {
+  position: relative;
+  width: 220px;
+  height: 220px;
+  margin: auto;
+}
+
+svg {
+  transform: rotate(-90deg);
+}
+
+.bg-circle {
+  fill: none;
+  stroke: rgba(255,255,255,0.1);
+  stroke-width: 10;
+}
+
+#progress {
+  fill: none;
+  stroke: #7c7cff;
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-dasharray: 565;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 1s linear;
+}
+
+/* TIME TEXT */
+#time {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 32px;
+  font-weight: 500;
+}
+
+/* DOTS */
+.dots {
+  margin: 20px 0;
+}
+
+.dots span {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 4px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+}
+
+.dots .active {
+  background: #7c7cff;
+}
+
+/* BUTTON */
+button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: #7c7cff;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(124,124,255,0.6);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+input {
+  width: 80%;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 10px;
+  border: none;
+  text-align: center;
+}
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.settings input {
+  width: 60%;
+}
+
+.settings button {
+  margin-top: 5px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: none;
+  background: #7c7cff;
+  color: white;
+  cursor: pointer;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pomodoro Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <h2>Pomodoro Timer</h2>
+
+  <!-- TASK INPUT -->
+  <input id="taskInput" placeholder="Enter your task..." />
+
+  <!-- TIME SETTINGS -->
+  <div class="settings">
+    <input id="focusInput" type="number" placeholder="Focus (min)" />
+    <input id="breakInput" type="number" placeholder="Break (min)" />
+    <button onclick="applySettings()">Apply</button>
+  </div>
+
+  <!-- DISPLAY TASK -->
+  <div class="task" id="taskDisplay">No task</div>
+
+  <!-- TIMER -->
+  <div class="timer-wrap">
+    <svg width="220" height="220">
+      <circle cx="110" cy="110" r="90" class="bg-circle"></circle>
+      <circle cx="110" cy="110" r="90" id="progress"></circle>
+    </svg>
+    <div id="time">25:00</div>
+  </div>
+
+  <!-- BUTTON -->
+  <button id="controlBtn" onclick="toggleTimer()">▶</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
